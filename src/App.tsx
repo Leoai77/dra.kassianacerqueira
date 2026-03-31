@@ -80,15 +80,21 @@ const Hero = () => (
           Ortodontia, Estética Facial e Procedimentos Odontológicos com excelência e sofisticação.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
-          <a 
+          <motion.a 
             href={WHATSAPP_LINK}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-primary text-white px-8 py-4 rounded-full text-lg font-medium hover:bg-primary-dark transition-all shadow-xl hover:-translate-y-1"
+            animate={{ scale: [1, 1.05, 1] }}
+            transition={{ 
+              duration: 2, 
+              repeat: Infinity, 
+              ease: "easeInOut" 
+            }}
           >
             Agende sua avaliação
             <ChevronRight size={20} />
-          </a>
+          </motion.a>
         </div>
       </motion.div>
       <motion.div 
@@ -270,15 +276,21 @@ const FinalCTA = () => (
     <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
       <h2 className="text-4xl md:text-6xl font-serif text-stone-900 mb-6">Agende sua consulta agora</h2>
       <p className="text-xl text-stone-600 mb-10">Transforme seu sorriso com quem entende de estética e saúde.</p>
-      <a 
+      <motion.a 
         href={WHATSAPP_LINK}
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-3 bg-primary-dark text-white px-10 py-5 rounded-full text-xl font-medium hover:bg-stone-900 transition-all shadow-2xl hover:-translate-y-1"
+        animate={{ scale: [1, 1.05, 1] }}
+        transition={{ 
+          duration: 2, 
+          repeat: Infinity, 
+          ease: "easeInOut" 
+        }}
       >
         <Phone size={24} />
         Falar no WhatsApp
-      </a>
+      </motion.a>
       <p className="mt-6 text-primary-dark font-medium uppercase tracking-widest text-xs animate-pulse">
         Vagas limitadas por semana
       </p>
@@ -341,15 +353,21 @@ const Contact = () => (
 );
 
 const FloatingWA = () => (
-  <a 
+  <motion.a 
     href={WHATSAPP_LINK}
     target="_blank"
     rel="noopener noreferrer"
     className="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center"
     aria-label="WhatsApp"
+    animate={{ scale: [1, 1.1, 1] }}
+    transition={{ 
+      duration: 2, 
+      repeat: Infinity, 
+      ease: "easeInOut" 
+    }}
   >
     <MessageCircle size={32} />
-  </a>
+  </motion.a>
 );
 
 export default function App() {
